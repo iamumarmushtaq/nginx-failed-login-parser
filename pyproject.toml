@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nginx-failed-login-parser"
+version = "0.1.0"
+description = "Find failed logins and brute-force bursts in local Nginx access logs."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["nginx", "log-analysis", "brute-force-detection", "blue-team", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/nginx-failed-login-parser"
+
+[project.scripts]
+nginx-failed-login-parser = "nginx_failed_login_parser:main"
+
+[tool.setuptools]
+py-modules = ["nginx_failed_login_parser"]
